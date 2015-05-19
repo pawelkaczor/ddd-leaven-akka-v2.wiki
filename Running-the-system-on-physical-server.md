@@ -20,8 +20,13 @@ docker run --name sales-view-store -d -p 5432:5432 postgres
 :bulb: Postgresql console: `psql -h localhost -p 5432 -U postgres`
 
 
+Building the system
 ------------------------------
-Running subsystems
+~~~
+sbt stage
+~~~
+
+Running the system
 ------------------------------
 
 As there are multiple applications per subsystem, running/monitoring the whole system is not straightforward. If you want to start the system as quickly as possible just run scripts located in [run-scripts](run-scripts) directory. But I would recommend you configure [supervisord] http://supervisord.org/) to include [supervisord-configs](supervisord-configs) dir and use supervisorctrl` command-line tool to start/restart/stop all services.
