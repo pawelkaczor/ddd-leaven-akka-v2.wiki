@@ -1,0 +1,27 @@
+Prerequisites
+------------------------------
+
+#### Event Store (EventStore)
+
+[Download](http://docs.geteventstore.com/introduction/) and install EventStore manually or simply start docker container from command-line:
+~~~
+docker run --name ecommerce-event-store -d -p 2113:2113 -p 1113:1113 newion/eventstore:3.0.3
+~~~
+
+##### EventStore projections
+Run [enable-projections](enable-projections) script.
+
+#### View Store (PostgreSQL)
+Install manually or start docker container from command-line:
+~~~
+docker run --name sales-view-store -d -p 5432:5432 postgres
+~~~
+
+:bulb: Postgresql console: `psql -h localhost -p 5432 -U postgres`
+
+
+------------------------------
+Running subsystems
+------------------------------
+
+As there are multiple applications per subsystem, running/monitoring the whole system is not straightforward. If you want to start the system as quickly as possible just run scripts located in [run-scripts](run-scripts) directory. But I would recommend you configure [supervisord] http://supervisord.org/) to include [supervisord-configs](supervisord-configs) dir and use supervisorctrl` command-line tool to start/restart/stop all services.
