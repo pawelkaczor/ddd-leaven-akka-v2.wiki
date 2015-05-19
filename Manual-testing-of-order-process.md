@@ -1,4 +1,4 @@
-We can test the system by sending commands and queries from command-line interface. We will use [http](https://github.com/jakubroztocil/httpie). To buy a product the client needs to send following commands to our e-commerce system:
+We can test the system by sending commands and queries from command-line interface. We will use [http](https://github.com/jakubroztocil/httpie) - user-friendly command line HTTP client. To buy a product the client needs to send following commands to our e-commerce system:
 
 1. Create reservation
   * `http :9100/ecommerce/sales Command-Type:ecommerce.sales.CreateReservation reservationId="r1" customerId="customer-1"`
