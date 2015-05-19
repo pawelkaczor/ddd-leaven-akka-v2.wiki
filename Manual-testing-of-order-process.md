@@ -18,3 +18,7 @@ We can test the system by sending commands and queries from command-line interfa
 5. Check read side
   * display reservation: `http :9110/ecommerce/sales/reservation/r1`
   * display shipment status: `http :9310/ecommerce/shipping/shipment/order/r1`
+
+
+#### End-to-end test
+This sample order process (as defined above) has been implemented as end-to-end test: [[https://github.com/pawelkaczor/ddd-leaven-akka-v2/wiki/End-to-end-test-of-order-process]]
