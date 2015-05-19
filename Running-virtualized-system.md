@@ -27,3 +27,10 @@ vagrant up
 - `vagrant docker-logs -f [<app-name>]` - display live logs from all or single application(s)
 - `vagrant destroy -f [<app-name>]` - stop and remove container image of all or single application(s) 
 
+
+Testing the system
+------------------------------
+
+You are ready now to test the system. Please choose:
+- [[Manual testing of order process]]
+- [[End to end test of order process]]
