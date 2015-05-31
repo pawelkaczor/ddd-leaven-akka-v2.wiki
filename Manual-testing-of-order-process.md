@@ -12,7 +12,7 @@ We can test the system by sending commands and queries from command-line interfa
   * `http :9100/ecommerce/sales Command-Type:ecommerce.sales.ConfirmReservation reservationId="r1"`
 
 4. Pay
-  * `echo '{"invoiceId": "{{INVOICE_ID}}", "orderId": "r1", "amount": { "doubleValue": 10.0, "currencyCode": "USD"}, "paymentId": "230982342"}' | http :9200/ecommerce/invoicing Command-Type:ecommerce.invoicing.ReceivePayment`
+  * `echo '{"invoiceId": "r1", "orderId": "r1", "amount": { "doubleValue": 10.0, "currencyCode": "USD"}, "paymentId": "230982342"}' | http :9200/ecommerce/invoicing Command-Type:ecommerce.invoicing.ReceivePayment`
   * :bulb: If you do not pay within ~ 3 minutes, reservation will be canceled
 
 5. Check read side
