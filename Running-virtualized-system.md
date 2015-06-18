@@ -27,6 +27,8 @@ vagrant up
 - `vagrant docker-logs -f [<app-name>]` - display live logs from all or single application(s)
 - `vagrant destroy -f [<app-name>]` - stop and remove container image of all or single application(s) 
 
+##### sbt commands
+- `redeploy` - command alias for rebuilding and restarting current application or whole system (if called from root project)
 
 Testing the system
 ------------------------------
