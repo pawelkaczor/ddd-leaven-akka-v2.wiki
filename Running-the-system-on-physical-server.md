@@ -29,7 +29,7 @@ sbt stage
 Running the system
 ------------------------------
 
-As there are multiple applications per subsystem, running/monitoring the whole system is not straightforward. If you want to start the system as quickly as possible just run [run-all](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/run-scripts/run-all) bash script. But I would recommend you to configure [supervisord] http://supervisord.org/) to include [supervisord-configs](https://github.com/pawelkaczor/ddd-leaven-akka-v2/tree/master/supervisord-configs) directory and use `supervisorctrl` command-line tool to start/restart/stop all services.
+As there are multiple applications per subsystem, running/monitoring the whole system is not straightforward. If you want to start the system as quickly as possible just run [run-all](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/run-scripts/run-all) bash script. But I would recommend you to configure [supervisord](http://supervisord.org/) to include [supervisord-configs](https://github.com/pawelkaczor/ddd-leaven-akka-v2/tree/master/supervisord-configs) directory and use `supervisorctrl` command-line tool to start/restart/stop all services.
 
 Testing the system
 ------------------------------
