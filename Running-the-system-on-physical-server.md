@@ -9,7 +9,7 @@ docker run --name ecommerce-event-store -d -p 2113:2113 -p 1113:1113 newion/even
 ~~~
 
 ##### EventStore projections
-Run [enable-projections](enable-projections) script.
+Run [enable-projections](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/enable-projections) script.
 
 #### View Store (PostgreSQL)
 Install manually or start docker container from command-line:
@@ -29,7 +29,7 @@ sbt stage
 Running the system
 ------------------------------
 
-As there are multiple applications per subsystem, running/monitoring the whole system is not straightforward. If you want to start the system as quickly as possible just run scripts located in [run-scripts](run-scripts) directory. But I would recommend you configure [supervisord] http://supervisord.org/) to include [supervisord-configs](supervisord-configs) dir and use supervisorctrl` command-line tool to start/restart/stop all services.
+As there are multiple applications per subsystem, running/monitoring the whole system is not straightforward. If you want to start the system as quickly as possible just run [run-all](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/run-scripts/run-all) bash script. But I would recommend you to configure [supervisord] http://supervisord.org/) to include [supervisord-configs](https://github.com/pawelkaczor/ddd-leaven-akka-v2/tree/master/supervisord-configs) directory and use `supervisorctrl` command-line tool to start/restart/stop all services.
 
 Testing the system
 ------------------------------
