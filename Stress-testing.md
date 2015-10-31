@@ -11,5 +11,8 @@ Stress testing is easy thanks to [wrk](https://github.com/wg/wrk)!.
 - [stress.sh](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/commons/stress-test/stress.sh) - actual stress test
 
 ### Running
-You don't need to install and configure wrk by yourself. We can use execute the stress test from docker container built from this [Dockerfile](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/commons/stress-test/Dockerfile).
+You don't need to install and configure `wrk` and `nginx` by yourself. You can use a docker container built from this [Dockerfile](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/commons/stress-test/Dockerfile).
+
+To start the container execute: [start-test-bench.sh](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/commons/stress-test/start-test-bench.sh)
+The script will pull `newion/wrk` image and run `ecommerce-test-bench` container that will start interactive bash session. Now you can run warm-up and stress-test by executing `warmup.sh` and `stress.sh` scripts located under `/mnt/stress-test` respectively. Notice that `${DDD_LEAVEN_AKKA_HOME}/commons/stress-test` folder on host system was mounted as a data volume `/mnt/stress-test` in the docker container (thus you can apply changes to test configuration without restarting the test bench (docker container))
 
