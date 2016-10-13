@@ -16,7 +16,7 @@ Running the system
 ------------------------------
 ~~~
 cd e2e-tests
-vagrant up
+vagrant up --no-parallel
 ~~~
 
 ##### Useful commands
