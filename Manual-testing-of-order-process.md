@@ -5,7 +5,7 @@ We can test the system by sending commands and queries from command-line interfa
 
 
 2) Add product
-  * `echo '{"reservationId": "r1", "product": { "snapshotId": { "aggregateId": "123456789", "sequenceNr": 0 }, "name": "DDDD For Dummies - 7th Edition", "productType": 1, "price": { "doubleValue": 10.0, "currencyCode": "USD"}}, "quantity": 1}' | http :9100/ecommerce/sales Accept:text/plain Command-Type:ecommerce.sales.ReserveProduct`
+  * `echo '{"reservationId": "r1", "product": { "id": "someProductId", "version": 1, "name": "DDDD For Dummies - 7th Edition", "productType": 1, "price": { "doubleValue": 10.0, "currencyCode": "USD"}}, "quantity": 1}' | http :9100/ecommerce/sales Accept:text/plain Command-Type:ecommerce.sales.ReserveProduct`
 
 ***
 Steps 3 and 4 (see below) - big picture
