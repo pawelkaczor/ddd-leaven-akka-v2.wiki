@@ -5,11 +5,11 @@ Prerequisites
 
 [Download](http://docs.geteventstore.com/introduction/) and install EventStore manually or simply start docker container from command-line:
 ~~~
-docker run --name ecommerce-event-store -d -p 2113:2113 -p 1113:1113 eventstore/eventstore
+docker run --name ecommerce-event-store -d -p 2113:2113 -p 1113:1113 -e EVENTSTORE_RUN_PROJECTIONS=All -e EVENTSTORE_START_STANDARD_PROJECTIONS=true eventstore/eventstore
 ~~~
 
 ##### EventStore projections
-Run [enable-projections](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/commons/enable-projections) script.
+Run [create-projections](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/commons/create-projections) script.
 
 #### View Store (PostgreSQL)
 Install manually or start docker container from command-line:
