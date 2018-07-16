@@ -1,9 +1,6 @@
 Prerequisites
 ------------------------------
-All you need is Vagrant (with additional plugin) and Docker. 
-
-Vagrant plugins:
- - https://github.com/emyl/vagrant-triggers
+All you need is Vagrant and Docker. 
 
 
 Building the system
