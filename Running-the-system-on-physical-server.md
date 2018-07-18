@@ -5,7 +5,7 @@ Prerequisites
 
 [Download](http://docs.geteventstore.com/introduction/) and install EventStore manually or simply start docker container from command-line:
 ~~~
-docker run --name ecommerce-event-store -d -p 2113:2113 -p 1113:1113 -e EVENTSTORE_RUN_PROJECTIONS=All -e EVENTSTORE_START_STANDARD_PROJECTIONS=true newicom/eventstore
+docker run --name ecommerce-event-store -d -p 2113:2113 -p 1113:1113 -e EVENTSTORE_RUN_PROJECTIONS=All newicom/eventstore
 ~~~
 
 #### View Store (PostgreSQL)
