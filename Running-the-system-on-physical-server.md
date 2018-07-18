@@ -8,9 +8,6 @@ Prerequisites
 docker run --name ecommerce-event-store -d -p 2113:2113 -p 1113:1113 -e EVENTSTORE_RUN_PROJECTIONS=All -e EVENTSTORE_START_STANDARD_PROJECTIONS=true newicom/eventstore
 ~~~
 
-##### EventStore projections
-Run [create-projections](https://github.com/pawelkaczor/ddd-leaven-akka-v2/blob/master/commons/create-projections) script.
-
 #### View Store (PostgreSQL)
 Install manually or start docker container from command-line:
 ~~~
